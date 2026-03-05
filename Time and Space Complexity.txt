@@ -1,0 +1,10 @@
+########    Time Complexity    ########
+
+--- time complexity is the time taken to execute the program as the increase of inputs
+                
+                               (or)
+
+--- rate of increase of the execution as the increase in the input size
+  
+
+//////////////  Big Oh notation 0()  ////////////
